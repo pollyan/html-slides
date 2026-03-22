@@ -1,0 +1,75 @@
+{
+  "skill_name": "html-slides",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我把这个 POC 方案文档转成幻灯片。文档内容如下：\n\n# 神州信息 AI 编码工具 POC 实施方案\n\n## 一、项目背景\n\n神州信息作为金融IT领域的核心服务商，其核心银行系统（SUNLINE）已在全球60余家银行落地部署。本次POC旨在评估InfCode AI编码工具在金融级高合规代码场景下的实际提效能力。\n\n## 二、核心目标\n\n1. **效率验证**：纯编码阶段目标达成25%以上效率提升（相比纯人工基线）\n2. **质量底线**：AI辅助代码的缺陷密度须持平或优于人工水平（以SonarQube静态扫描结果为裁定标准）\n3. **合规适配**：所有生成代码须通过金融监管要求的代码审计（无高危漏洞，符合OWASP Top10规范）\n\n## 三、试点范围\n\n选定项目：**账务核心模块重构**（共计预估120人天）\n- 技术栈：Java 17 + Spring Boot 3.x + MyBatisPlus + MySQL 8.0\n- 目标功能：账户体系重构、余额快照机制、分布式事务链路改造\n- 参与人员：3名资深Java工程师 + 1名架构师\n\n## 四、实施阶段\n\n### 阶段一：环境准备与规范沉淀（第1-2周）\n- 1.1 搭建InfCode工作空间，配置.mdc规范文件（Java代码规范、Spring Bean命名规范、事务边界规范）\n- 1.2 上传业务知识库：接口文档、数据字典、历史需求PRD\n- 1.3 DeepWiki扫描代码仓库，生成架构知识图谱\n\n### 阶段二：AI辅助编码试点（第3-5周）\n- 2.1 账户体系重构：AI生成DTO/VO层代码、Mapper接口与XML、Service层业务逻辑\n- 2.2 余额快照机制：AI设计快照触发策略、生成定时任务框架代码\n- 2.3 分布式事务：AI辅助编写Saga编排逻辑、补偿事务代码模板\n\n### 阶段三：验收与ROI核算（第6周）\n- 3.1 代码质量验收：SonarQube扫描 + 人工Code Review（双重把关）\n- 3.2 工时数据汇总：分别统计AI辅助vs纯人工相同功能点完成时间\n- 3.3 ROI报告输出：核算工时节省、BUG密度对比、长期边际成本预测\n\n## 五、计量基准\n\n效率公式：\nAI提效比 = (人工基线工时 - AI辅助实际工时) / 人工基线工时 × 100%\n\n排除项：需求变更沟通、环境故障等不可抗因素不计入AI工时\n保留项：AI生成代码逻辑错误导致的返工时间，全额计入AI辅助耗时\n\n## 六、时间与人力安排\n\n- 开始时间：2026年4月第1周\n- 结束时间：2026年5月第2周（共6周）\n- 词元无限支持：每周2次现场（半天/次）+ 随时在线支持\n- 神州信息投入：3名全栈工程师（全程），架构师（阶段一+三参与）",
+      "expected_output": "A complete, single-file HTML presentation using the Dark Night Bonfire design system. Should include: title slide, goals slide (3-card grid), scope slide, at least 2 process timeline slides, KPI/metrics slide, and schedule slide. All content from the document must appear somewhere in the slides (none deleted). Edit mode, fullscreen, nav dots must all be present and functional."
+    },
+    {
+      "id": 2,
+      "prompt": "我有一份新华保险的 AI 测试工具推广方案，帮我整理成 slides。内容如下：\n\n# 新华保险 AegisAI 测试平台试点方案\n\n## 背景与痛点\n\n新华保险核心业务系统每季度大版本发布一次，当前测试团队（28人）面临以下三大挑战：\n\n**痛点1 - 回归测试人力瓶颈**\n每次大版本发布需进行全量回归测试，覆盖约2300个测试用例，完全依赖手工执行，平均耗时14个工作日，严重压缩开发迭代周期。\n\n**痛点2 - 测试用例维护成本高**\n系统UI每次迭代后，约30%的自动化脚本失效，需要人工逐条修复，修复成本占测试团队总工时的40%。\n\n**痛点3 - 测试覆盖盲区**\n人工设计测试用例时，边界值、异常路径覆盖率不足，历史上曾有3次因边界条件未覆盖导致的生产事故。\n\n## AegisAI 解法\n\n**S1 - 智能回归测试**\n基于历史测试录制 + AI变更影响分析，自动识别本次变更的影响域，生成精准的回归测试范围（而非全量回归），预计将回归测试天数从14天压缩至3-4天。\n\n**S2 - 自愈式脚本维护**\n UI变更后，AegisAI通过视觉识别 + DOM差异比对，自动修复失效脚本（准确率92%+），将40%的修复工时降低至5%以下。\n\n**S3 - AI用例生成**\n输入需求文档或接口Swagger，AI自动生成边界值测试用例、异常路径用例，历史缺陷模式库辅助覆盖高频漏测场景。\n\n## 试点计划\n\n- 试点系统：寿险核心系统（保单管理模块）\n- 周期：8周\n- 参与团队：测试部门6人小组（2名自动化测试工程师 + 4名业务测试工程师）\n\n| 周次 | 里程碑 | 负责方 |\n|------|--------|--------|\n| 第1-2周 | 平台接入、录制历史用例基线 | 词元无限主导，新华配合 |\n| 第3-5周 | AI回归测试试运行，SmartRepair初验 | 共同推进 |\n| 第6-7周 | AI用例生成全量试用 | 新华测试团队主导 |\n| 第8周 | ROI核算、评审报告 | 双方共同 |\n\n## 预期收益\n\n- 回归测试周期：14天 → 3-4天（缩短约75%）\n- 脚本维护工时：占总工时40% → 5%以下\n- 用例覆盖率：提升至历史缺陷高频场景95%覆盖\n- 测试人力可释放用于更高价值的探索性测试",
+      "expected_output": "A complete HTML presentation. Should include: title slide, pain-solution layout slide, solution detail slides, schedule slide, and benefits/ROI slide. All 3 pain points and all 3 solutions must appear with their quantitative details preserved exactly (14天, 2300个, 30%, 40%, 3次, 92%+, 75%, etc.). Edit mode and fullscreen must work."
+    },
+    {
+      "id": 3,
+      "prompt": "把下面这份竞品分析报告做成演示文稿：\n\n# AI编码工具市场竞品分析 2026Q1\n\n## 一、市场格局总览\n\n当前国内 AI 编码辅助市场已进入存量博弈阶段，已有产品按定位可分为三类：\n\n**通用型**：GitHub Copilot（全球份额第一，月活超500万开发者），以代码补全和小范围生成为主要卖点，缺乏对中国代码规范体系的深度理解。\n\n**本土化通用型**：百度Comate、阿里通义灵码，借助国内云服务生态快速铺量，但缺乏企业级上下文管理能力，难以在复杂历史代码库场景下保持质量。\n\n**垂直专精型**（InfCode所在象限）：专注企业大型代码库的规范绑定、知识库沉淀和上下文装配，以量化提效为核心价值主张，目标客户为有明确ROI诉求的企业研发团队。\n\n## 二、核心差异对比\n\n| 维度 | GitHub Copilot | 通义灵码 | InfCode |\n|------|---------------|----------|--------|\n| 上下文容量 | 8K tokens | 16K tokens | 200K tokens |\n| 知识库接入 | 不支持 | 有限支持 | 全量文档+代码库 |\n| 私有化部署 | 企业版支持 | 支持 | 支持（含离线） |\n| 代码规范绑定（.mdc） | 不支持 | 有限规则 | 完整.mdc体系 |\n| 量化提效报告 | 无 | 无 | 内置仪表盘 |\n| 定价模式 | 按人头SaaS | 按Token | 按坐席年费 |\n\n## 三、InfCode 核心竞争壁垒\n\n1. **200K 超长上下文**：唯一可将整个微服务代码库装入单次对话窗口的产品，解决跨文件理解难题\n2. **企业知识库深度绑定**：支持 docx/pdf/md/接口文档批量导入，构建企业私有的领域知识底座\n3. **量化闭环**：内置工时追踪与提效仪表盘，让 ROI 可视可测\n4. **本土合规**：满足央企/金融/政务数据安全要求，支持完全离线私有化\n\n## 四、机会与风险\n\n**待突破**：\n- 品牌知名度相比 GitHub Copilot 仍有差距，需要通过 POC 案例积累口碑\n- 定价相对较高（年费模式），需要 ROI 数据支撑采购决策\n\n**市场机会**：\n- 2026年国产化替代政策持续加码，央企/国企对境外 SaaS 工具的采购限制趋严\n- 金融、电力、医疗等强监管行业天然需要私有化部署，蓝海市场尚未饱和",
+      "expected_output": "A complete HTML presentation. Should include: title/cover slide, market overview slide with 3 competitor categories, competitive comparison table or cards slide, InfCode differentiators slide, and opportunities/risks slide. All quantitative data must be preserved exactly (500万, 8K/16K/200K tokens, etc.). The competitive comparison table should be visually encoded, not just a plain HTML table."
+    },
+    {
+      "id": 4,
+      "prompt": "帮我把下面这份企业 AI 研发转型方案整理成幻灯片：\n\n# 企业 AI 研发转型方案\n\n## 转型目标\n\n企业推进 AI 转型，并不是为了让员工学会使用几个大模型工具，而是为了形成可持续使用 AI 的组织能力。\n\n- 短期：提升个人效率与局部流程速度\n- 中期：让 AI 进入团队协作流程，改善整体交付质量\n- 长期：沉淀为知识库、工作流、智能体和治理机制组成的组织资产\n\n## SDD 研发流程\n\n结合当前实践，SDD 驱动的研发机制覆盖知识准备、规划分析、方案设计、开发实施、测试验证和代码评审与闭环。\n\n### 测试验证阶段\n- 5.1 部署最新测试版本\n- 5.2 执行集成与端到端测试\n- 5.3 记录请求与返回结果\n- 5.4 追踪日志与问题定位\n- 5.5 回流修复与重新验证\n- 5.6 形成测试报告\n\n## 角色与职责\n\n| 角色 | 核心定位 | 在流程中的主要职责 |\n|------|----------|--------------------|\n| 产品经理 | 把业务需求转化为可执行研发输入 | 负责需求采集、需求标准化、边界澄清和验收标准定义 |\n| 开发工程师 | 在规范约束下完成设计、编码、联调和修复 | 先写失败测试，再做最小实现，再补边界分支，并同步维护实现记录 |\n| 测试工程师 | 建立质量验证机制并执行测试闭环 | 负责测试环境验证、结果记录、日志追踪、问题回流和测试报告输出 |\n\n## 核心结论\n\n这不是一次单纯的工具升级，而是围绕研发流程、组织分工、知识沉淀和质量控制机制展开的系统性重构。\n从方法路径上看，应围绕 SDD 工作流重构需求分析、方案设计、开发实施、测试验证和评审控制等关键环节。\n从组织落地上看，应先在试点团队中把方法跑通、把流程立住、把机制建起来。",
+      "expected_output": "A complete HTML presentation. It must preserve all 6 named SDD stages visibly somewhere in the deck and must not collapse testing steps 5.3-5.6 into one combined item. Any slide that shows both text and Mermaid for the SDD flow must keep them at the same semantic granularity. The role matrix must preserve both role names and their workflow responsibilities visibly, not only a one-line positioning. The closing conclusion slide must keep the main conclusion, method path, and landing recommendation directly visible rather than hiding them all in hover-only detail. If a process step carries a meaningful second layer such as a control point or output condition, that layer must stay visible somewhere or be explicitly assigned to hover detail rather than silently disappearing."
+    },
+    {
+      "id": 5,
+      "prompt": "把下面这段方法论总结整理成幻灯片：\n\n# 当前流程的亮点与价值\n\n为了更清晰地提炼其可借鉴价值，可以将当前阶段的亮点概括为以下三点：\n\n| 亮点 | 具体体现 | 对转型的启示 |\n|------|----------|--------------|\n| 知识前置而不是工具前置 | 在需求分析和开发之前，先建设并加载统一知识库，让 AI 基于真实业务与技术上下文工作。 | AI 转型不能只买工具，必须先补知识资产化基础。 |\n| AI 介入点显著前移 | AI 覆盖了需求采集、需求审查、服务拆解、方案设计和编码等完整链路。 | 核心价值体现在前期判断更清楚、返工更少，而不仅仅是提高编码速度。 |\n| 从规范到实现形成闭环 | 需求拆解、方案设计、任务拆分、开发实现、测试验证和评审控制前后衔接紧密。 | AI 应用要嵌入主流程，而不是散落在若干独立工具点上。 |",
+      "expected_output": "A complete HTML presentation. Each of the 3 highlights must remain a visible unit. The deck must preserve both the factual description (`具体体现`) and the takeaway column (`对转型的启示`) as visible meaning-bearing content somewhere in the visible layout, rather than hiding the takeaway layer entirely in hover-only detail."
+    },
+    {
+      "id": 6,
+      "prompt": "把下面这份概念说明整理成演示文稿：\n\n# SDD 的概念与意义\n\n规范驱动开发（Specification-Driven Development，SDD）是一种以“规范先行”为核心逻辑的研发工作模式。其基本思路是：在实际编码开始之前，通过结构化的规范文档明确需求边界、系统设计、接口定义、测试预期和质量要求；开发过程则在规范约束下推进，最终以规范文档作为验收和评审的基准。\n\nSDD 并非全新概念，但在 AI 编码时代具有新的现实意义。原因在于，大模型在代码生成方面的能力边界，与规范的完整度高度相关。一旦输入规范清晰，AI 生成的代码越准确、越可控；当规范缺失或模糊时，AI 的输出就会不稳定，甚至引入幻觉式错误，反而增加人工核查成本。\n\n推广 SDD 的必要性主要体现在三点：\n1. 解决“人走经验走”的知识断层问题\n2. 为 AI 参与研发提供稳定的输入条件\n3. 让流程结果变得可追溯、可评审、可复制",
+      "expected_output": "A complete HTML presentation. The visible layer must be presentation-ready rather than a pasted document paragraph. It should preserve the definition, why-it-matters logic, and the 3 necessity points with semantic fidelity, while moving longer source wording into a secondary depth layer when helpful."
+    },
+    {
+      "id": 7,
+      "prompt": "把这组连续流程页做成 slides：\n\n# 开发实施阶段\n- 4.1 按任务单元进入开发\n- 4.2 先编写失败测试\n- 4.3 执行最小实现\n- 4.4 补齐边界与异常分支\n\n# 开发实施阶段（续）\n- 4.5 记录测试与生成命令\n- 4.6 整理集成测试计划\n- 4.7 进行结构化代码审查\n- 4.8 形成测试交接材料\n\n# 测试验证阶段\n- 5.1 部署最新测试版本\n- 5.2 执行集成与端到端测试\n- 5.3 记录请求与返回结果\n- 5.4 追踪日志与问题定位\n- 5.5 回流修复与重新验证\n- 5.6 形成测试报告",
+      "expected_output": "A complete HTML presentation. These continuous process pages should stay in the same layout family with a stable left/right relationship and the same layout family language across the sequence. If one page uses a right-side mini-map or process diagram, adjacent process continuation pages should keep the same diagram role unless the information type clearly changes. When a process step has a meaningful second-layer control point or supporting detail, that detail should be deliberately placed either in visible copy, hover depth, or a continuation slide instead of being dropped."
+    },
+    {
+      "id": 8,
+      "prompt": "帮我把这份文稿整理成幻灯片：\n\n# 传统企业 AI 产研转型方案\n\n文件名备注：神州信息AI转型方案领导更新版.md\n\n## 汇报目标\n向管理层说明企业为什么要推进 AI 产研转型，以及如何通过 SDD 工作流、组织分工和知识机制完成落地。\n\n## 核心结论\n这不是一次单纯的工具升级，而是围绕研发流程、组织分工、知识沉淀和质量控制机制展开的系统性重构。",
+      "expected_output": "A complete HTML presentation. The cover slide may show the client name, project title, and audience-facing report context, but it must not surface internal drafting metadata from the source filename such as `领导更新版`, `修订版`, `终稿`, `v2`, or similar revision markers unless the user explicitly asks for them."
+    },
+    {
+      "id": 9,
+      "prompt": "把下面这页整理成一张管理层汇报 slide：\n\n# 转型背景与目标\n\n## 为什么现在必须转\n- 传统企业的产研体系正同时承受效率、成本、协同、复用四重压力\n- 产品型团队面临高频迭代下的响应压力与质量压力\n- 项目制团队面临重复交付、经验难复用、利润空间被压缩\n\n## 转型目标的三个层次\n- 短期：提升个人效率与局部流程速度\n- 中期：让 AI 进入团队协作流程，改善整体交付质量\n- 长期：沉淀为知识库、工作流、智能体和治理机制组成的组织资产",
+      "expected_output": "A complete HTML presentation. For this relatively compact two-column argument page, the outer frame should be vertically centered and content-adaptive rather than stretched to fill the full viewport height. The two columns should still align to the same rectangular footprint, but the slide should not leave a large empty block below the visible content just because it used `content-fill`."
+    },
+    {
+      "id": 10,
+      "prompt": "把下面这页整理成一张 slide：\n\n# 核心判断与三条建议\n\n## 核心判断\n企业推进 AI 转型，关键不在于先采购多少工具，而在于先把流程和知识底座立住。\n\n## 三条建议\n- 先选 1 个试点团队\n- 先建统一知识库\n- 先跑通一轮完整流程",
+      "expected_output": "A complete HTML presentation. The page should use an adaptive outer content frame rather than stretching panels to fill the viewport. If the slide uses multiple parallel blocks, they should align to the tallest peer block so the overall visible content forms one stable rectangle centered within the slide."
+    },
+    {
+      "id": 11,
+      "prompt": "把下面这份方案整理成前五页 slides：\n\n# 企业 AI 转型方案\n\n## 背景\n传统企业正在承受效率、成本、协同和复用压力。\n\n## 目标\n短期提效、中期协同、长期沉淀组织资产。\n\n## 方法\n围绕 SDD 工作流和组织能力重构推进落地。",
+      "expected_output": "A complete HTML presentation. The deck should not accidentally become icon-less. The cover or early slides should usually contain Lucide icons in title leads, tags, badges, or key cards so the visual language stays consistent with the design system."
+    },
+    {
+      "id": 12,
+      "prompt": "把下面这份方案整理成支持主题切换的商务 slides：\n\n# 转型判断与两类团队定位\n\n## 封面副标题\n从工具引入走向组织能力重构\n\n## 产品型团队\n### 核心任务\n围绕用户需求持续迭代，强调版本速度、反馈闭环和产品能力演进。\n\n### AI 优先切入点\n需求洞察、原型设计、研发辅助、自动化测试、运营分析。\n\n## 项目制团队\n### 核心任务\n聚焦项目交付、方案复制、实施效率和资源复用，关注项目利润率。\n\n### AI 优先切入点\n售前方案撰写、投标材料、交付知识调用、跨项目经验复用、售后支持。\n\n## 流程定位\n知识准备 -> 规划分析 -> 方案设计 -> 开发实施 -> 测试验证",
+      "expected_output": "A complete HTML presentation. Visible slide copy must remain theme-switchable: do not hardcode visible text colors with inline literals such as `color:white`, `#fff`, `#ffffff`, or fixed dark text colors in card headings, summary lines, or body copy. Mermaid should also avoid fixed node text colors such as `color:#fff` unless the user explicitly asked for a non-switchable branded diagram."
+    },
+    {
+      "id": 13,
+      "prompt": "把这份 25 页左右的企业 AI 转型方案整理成 slides。文档包含：转型背景、目标分层、两类团队差异、SDD 流程五阶段、组织机制、能力演进、评价指标、风险控制、行动建议。流程部分会拆成多页，另外还包含组织关系和演进路径内容。",
+      "expected_output": "The workflow should not skip checkpoints: first provide a slide plan, then wait for confirmation, then provide a full Blueprint Review before generating HTML. For a structurally rich deck of this size, Mermaid usage should be deliberate rather than accidental: at least the overall process/path plus one additional high-value candidate such as evolution path, organization/relationship structure, or comparison/positioning should be explicitly considered. Dense continuation process pages should not rely on a tall full-height right-side mini-map when that causes empty canvas or layout imbalance."
+    },
+    {
+      "id": 14,
+      "prompt": "把这份方案先做 Blueprint Review 给我确认。每页都要有线框图，再告诉我 visible / hover / visual / layout。",
+      "expected_output": "Blueprint Review should stay reviewable rather than collapsing into shorthand. Each slide should begin with a useful ASCII wireframe that reads like a page skeleton, not a loose inventory of labels. The wireframe should visibly reveal regions such as columns, stacked cards, sidebars, bottom summary strips, or diagram zones where relevant. The follow-up plan should keep enough detail to judge the page before HTML generation: `页面判断（Thesis）` may stay concise, but `明面信息（Visible）` and `折叠信息（Hover）` should name the actual cards, sections, steps, or second-layer units instead of compressing the slide into one vague sentence."
+    }
+  ]
+}

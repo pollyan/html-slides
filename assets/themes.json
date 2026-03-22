@@ -1,0 +1,141 @@
+{
+  "default": "bonfire-dark",
+  "themes": {
+    "bonfire-dark": {
+      "label": "深海篝火",
+      "hint": "当前默认主题",
+      "vars": {
+        "--bg-dark": "#001424",
+        "--bg-card": "#041F32",
+        "--bg-accent-box": "#0A2D42",
+        "--glass-bg": "rgba(4, 31, 50, 0.85)",
+        "--glass-hover-bg": "#0A2D42",
+        "--accent-blue": "#FF7D00",
+        "--accent-gold": "#FFECD1",
+        "--accent-green": "#14616E",
+        "--accent-pink": "#78290F",
+        "--text-light": "#F8FAFC",
+        "--text-muted": "rgba(255, 236, 209, 0.7)",
+        "--strong-text": "#FFFFFF",
+        "--tech-dot": "rgba(255, 125, 0, 0.16)",
+        "--panel-border": "rgba(255, 255, 255, 0.05)",
+        "--tooltip-bg": "#03111D",
+        "--tooltip-text": "#F0F4F8",
+        "--control-text": "#FFFFFF",
+        "--control-border": "rgba(255, 255, 255, 0.2)",
+        "--control-shadow": "0 4px 12px rgba(0, 0, 0, 0.5)"
+      },
+      "mermaid": {
+        "primaryColor": "transparent",
+        "primaryTextColor": "#F8FAFC",
+        "primaryBorderColor": "#FF7D00",
+        "lineColor": "#536B84",
+        "secondaryColor": "#FF7D00",
+        "tertiaryColor": "#03111D",
+        "fontFamily": "\"Space Grotesk\", sans-serif"
+      }
+    },
+    "graphite-cyan": {
+      "label": "石墨青锋",
+      "hint": "深色科技",
+      "vars": {
+        "--bg-dark": "#0F1720",
+        "--bg-card": "#182633",
+        "--bg-accent-box": "#223445",
+        "--glass-bg": "rgba(24, 38, 51, 0.86)",
+        "--glass-hover-bg": "#263A4E",
+        "--accent-blue": "#22C7D6",
+        "--accent-gold": "#DCE7EC",
+        "--accent-green": "#16A3A0",
+        "--accent-pink": "#8D5564",
+        "--text-light": "#F5FAFC",
+        "--text-muted": "rgba(220, 231, 236, 0.7)",
+        "--strong-text": "#FFFFFF",
+        "--tech-dot": "rgba(34, 199, 214, 0.16)",
+        "--panel-border": "rgba(220, 231, 236, 0.08)",
+        "--tooltip-bg": "#101A24",
+        "--tooltip-text": "#F5FAFC",
+        "--control-text": "#F5FAFC",
+        "--control-border": "rgba(220, 231, 236, 0.22)",
+        "--control-shadow": "0 4px 14px rgba(0, 0, 0, 0.45)"
+      },
+      "mermaid": {
+        "primaryColor": "transparent",
+        "primaryTextColor": "#F5FAFC",
+        "primaryBorderColor": "#22C7D6",
+        "lineColor": "#688194",
+        "secondaryColor": "#22C7D6",
+        "tertiaryColor": "#111C26",
+        "fontFamily": "\"Space Grotesk\", sans-serif"
+      }
+    },
+    "paper-indigo": {
+      "label": "云纸靛蓝",
+      "hint": "浅色咨询",
+      "vars": {
+        "--bg-dark": "#F5F1E8",
+        "--bg-card": "#FFFDF9",
+        "--bg-accent-box": "#EAE4D7",
+        "--glass-bg": "rgba(255, 253, 249, 0.88)",
+        "--glass-hover-bg": "#F3ECDD",
+        "--accent-blue": "#1E3A5F",
+        "--accent-gold": "#B7791F",
+        "--accent-green": "#2E7D68",
+        "--accent-pink": "#9B5B4C",
+        "--text-light": "#1F2937",
+        "--text-muted": "rgba(30, 58, 95, 0.68)",
+        "--strong-text": "#10233B",
+        "--tech-dot": "rgba(30, 58, 95, 0.16)",
+        "--panel-border": "rgba(30, 58, 95, 0.12)",
+        "--tooltip-bg": "#FFFDF9",
+        "--tooltip-text": "#1F2937",
+        "--control-text": "#1F2937",
+        "--control-border": "rgba(30, 58, 95, 0.16)",
+        "--control-shadow": "0 4px 14px rgba(30, 58, 95, 0.16)"
+      },
+      "mermaid": {
+        "primaryColor": "transparent",
+        "primaryTextColor": "#1F2937",
+        "primaryBorderColor": "#1E3A5F",
+        "lineColor": "#8391A3",
+        "secondaryColor": "#B7791F",
+        "tertiaryColor": "#F3ECDD",
+        "fontFamily": "\"Space Grotesk\", sans-serif"
+      }
+    },
+    "mist-teal": {
+      "label": "雾灰青绿",
+      "hint": "浅色企业",
+      "vars": {
+        "--bg-dark": "#EEF3F1",
+        "--bg-card": "#F9FCFB",
+        "--bg-accent-box": "#DEE9E6",
+        "--glass-bg": "rgba(249, 252, 251, 0.9)",
+        "--glass-hover-bg": "#E9F3F0",
+        "--accent-blue": "#145B5F",
+        "--accent-gold": "#C08A3E",
+        "--accent-green": "#2F8A72",
+        "--accent-pink": "#A0604B",
+        "--text-light": "#22313A",
+        "--text-muted": "rgba(20, 91, 95, 0.68)",
+        "--strong-text": "#18383D",
+        "--tech-dot": "rgba(20, 91, 95, 0.15)",
+        "--panel-border": "rgba(20, 91, 95, 0.12)",
+        "--tooltip-bg": "#F9FCFB",
+        "--tooltip-text": "#22313A",
+        "--control-text": "#22313A",
+        "--control-border": "rgba(20, 91, 95, 0.16)",
+        "--control-shadow": "0 4px 14px rgba(20, 91, 95, 0.14)"
+      },
+      "mermaid": {
+        "primaryColor": "transparent",
+        "primaryTextColor": "#22313A",
+        "primaryBorderColor": "#145B5F",
+        "lineColor": "#6C878A",
+        "secondaryColor": "#C08A3E",
+        "tertiaryColor": "#E8F1EE",
+        "fontFamily": "\"Space Grotesk\", sans-serif"
+      }
+    }
+  }
+}

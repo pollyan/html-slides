@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML Slides"
+  short_description: "Generate polished HTML slide decks from source documents"
+  default_prompt: "Use $html-slides to turn this document into a polished HTML slide deck. Do not skip the slide-plan confirmation or the page-by-page blueprint review unless the user explicitly waives that checkpoint. In Blueprint Review, the wireframe must look like a low-fidelity page skeleton with clear regions or boxes, not a tag list. Keep the blueprint content concrete enough for the user to judge each page before HTML generation. For longer or structurally rich decks, evaluate Mermaid candidates deliberately instead of letting diagrams appear only by chance."

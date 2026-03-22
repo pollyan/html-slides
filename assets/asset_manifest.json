@@ -1,0 +1,24 @@
+{
+  "runtime_modules": [
+    "shared.js",
+    "mermaid.js",
+    "reveal-manager.js",
+    "navigation-manager.js",
+    "compact-preview.js",
+    "fullscreen-manager.js",
+    "theme-manager.js",
+    "slide-editor.js",
+    "app.js"
+  ],
+  "default_css_tokens": {
+    "--title-size": "clamp(2.6rem, 5vw, 4.4rem)",
+    "--h2-size": "clamp(2.2rem, 4vw, 3.5rem)",
+    "--h3-size": "clamp(1.8rem, 2.8vw, 2.5rem)",
+    "--h4-size": "clamp(1.18rem, 1.6vw, 1.52rem)",
+    "--body-size": "clamp(1.08rem, 1.45vw, 1.32rem)",
+    "--small-size": "clamp(0.88rem, 1vw, 1.02rem)",
+    "--slide-padding": "clamp(1.5rem, 3vw, 2.5rem)",
+    "--content-gap": "clamp(1rem, 1.5vw, 1.5rem)",
+    "--element-gap": "clamp(0.6rem, 1vw, 1rem)"
+  }
+}

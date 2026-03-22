@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "id": "adaptive-grid",
+      "title": "自适应双栏页回归",
+      "content": "adaptive-grid.partial.html"
+    },
+    {
+      "id": "timeline-depth",
+      "title": "流程第二层信息回归",
+      "content": "timeline-depth.partial.html"
+    },
+    {
+      "id": "metadata-icons",
+      "title": "封面元信息与图标回归",
+      "content": "metadata-icons.partial.html"
+    }
+  ]
+}

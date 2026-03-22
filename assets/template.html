@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{TITLE}}</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=space-grotesk@400,500,700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        /* CSS_INJECT */
+    </style>
+</head>
+<body>
+    <div class="top-controls">
+        <button class="top-control-btn edit-toggle" id="editToggle" title="切换编辑模式（E）">
+            <i data-lucide="pencil-line"></i>[ 编辑 ]
+        </button>
+        <div class="theme-switcher" id="themeSwitcher">
+            <button class="top-control-btn" id="themeToggle" title="切换主题">
+                <i data-lucide="palette"></i>[ 主题 ]
+            </button>
+            <div class="theme-popover" id="themePopover" aria-label="主题切换面板"></div>
+        </div>
+        <button id="pdfBtn" title="导出为 PDF（浏览器打印 → 存储为PDF）" onclick="window.print()">⬇ PDF</button>
+        <button id="fsToggle" title="全屏演示（F）">
+            <i data-lucide="maximize"></i>[ 全屏 ]
+        </button>
+    </div>
+    <div class="nav-dots" id="navDots"></div>
+
+    <!-- CONTENT_INJECT -->
+
+    <div id="slide-tooltip"></div>
+    <div class="mermaidTooltip" style="opacity: 0;"></div>
+
+    <script>
+        /* JS_INJECT */
+    </script>
+</body>
+</html>

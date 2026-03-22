@@ -1,0 +1,17 @@
+{
+  "density_warning_exempt_markers": [
+    "minimal-density-ok",
+    "cover-slide",
+    "section-divider",
+    "center-focus"
+  ],
+  "density_warning_exempt_title_patterns": [
+    "封面",
+    "章节",
+    "致谢",
+    "结束语",
+    "附录"
+  ],
+  "issue_exemptions": [
+  ]
+}
