@@ -1,0 +1,152 @@
+<!-- === SLIDE 1: COVER === -->
+<section class="slide" id="slide-1">
+  <div class="tech-bg"></div>
+  <div class="slide-content card">
+    <div class="slide-body">
+      <div class="title-row">
+        <div class="title-badge"><i data-lucide="sparkles"></i></div>
+        <div>
+          <div class="slide-kicker">Showcase Deck</div>
+          <h1>Agent-Driven Engineering Platform</h1>
+        </div>
+      </div>
+      <div class="slide-content content-adaptive cards-centered">
+        <div class="glass-panel accent-blue">
+          <h3><i data-lucide="presentation"></i> 一句话定位</h3>
+          <p class="dense-text">把需求分析、方案设计、代码生成、测试验证、知识沉淀和交付治理串成一条可复用的 AI 研发流水线。</p>
+        </div>
+        <div class="glass-panel accent-gold">
+          <h3><i data-lucide="shield-check"></i> 核心判断</h3>
+          <p class="dense-text">真正可落地的 AI 研发平台，不只是更快生成代码，而是同时提升结构正确性、协作效率和质量可控性。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === SLIDE 2: COMPARISON === -->
+<section class="slide" id="slide-2">
+  <div class="tech-bg"></div>
+  <div class="slide-content card">
+    <h2 class="slide-title reveal editable" style="font-size: var(--h2-size); margin-bottom: var(--content-gap);">
+      <i data-lucide="git-compare-arrows"></i>
+      02. 传统研发 vs Agent 协同 <span class="text-muted title-meta" style="font-size: 0.6em; vertical-align: middle;">[ 方式对照 ]</span>
+    </h2>
+    <div class="grid-2 content-adaptive cards-fill">
+      <div class="glass-panel accent-pink">
+        <h3><i data-lucide="alert-triangle"></i> 传统模式的常见损耗</h3>
+        <div class="data-box">
+          <h4>信息断层</h4>
+          <p class="dense-text">需求、设计、开发、测试之间反复转译，语义丢失严重。</p>
+        </div>
+        <div class="data-box">
+          <h4>知识难复用</h4>
+          <p class="dense-text">团队经验散落在聊天、文档和个人脑中，无法稳定喂给 AI。</p>
+        </div>
+        <div class="data-box">
+          <h4>质量后置</h4>
+          <p class="dense-text">问题往往在联调、测试或上线阶段才暴露，返工成本高。</p>
+        </div>
+      </div>
+      <div class="glass-panel accent-green">
+        <h3><i data-lucide="rocket"></i> Agent 协同平台的改进方向</h3>
+        <div class="data-box">
+          <h4>结构先行</h4>
+          <p class="dense-text">先做语义拆解、任务规划和蓝图确认，再进入实现与生成。</p>
+        </div>
+        <div class="data-box">
+          <h4>知识入流</h4>
+          <p class="dense-text">把规范、架构、接口、案例沉淀为可检索、可注入、可回放的组织资产。</p>
+        </div>
+        <div class="data-box">
+          <h4>质量内建</h4>
+          <p class="dense-text">把 lint、validate、smoke、review 变成生成流程的一部分，而不是事后补救。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === SLIDE 3: PROCESS === -->
+<section class="slide" id="slide-3">
+  <div class="tech-bg"></div>
+  <div class="slide-content card">
+    <h2 class="slide-title reveal editable" style="font-size: var(--h2-size); margin-bottom: var(--content-gap);">
+      <i data-lucide="workflow"></i>
+      03. 交付闭环总览 <span class="text-muted title-meta" style="font-size: 0.6em; vertical-align: middle;">[ 流程主线 ]</span>
+    </h2>
+    <div class="grid-2 content-adaptive">
+      <div class="glass-panel accent-blue">
+        <div class="node-item use-accordion">
+          <div class="node-header">
+            <div class="node-index">1</div>
+            <div>
+              <h4>语义分解与任务规划</h4>
+              <p class="dense-text">先明确结论、关键论据、交付边界和信息层次，避免一上来就直接生成。</p>
+            </div>
+          </div>
+          <div class="node-extra">关键控制点：先把问题拆对，再把页面、模块或任务分给后续执行环节。</div>
+        </div>
+        <div class="node-item use-accordion">
+          <div class="node-header">
+            <div class="node-index">2</div>
+            <div>
+              <h4>蓝图确认与结构校正</h4>
+              <p class="dense-text">通过分页计划、线框蓝图或任务方案，把方向问题尽可能前置解决。</p>
+            </div>
+          </div>
+          <div class="node-extra">关键控制点：优先修正结构问题，而不是事后在完整产物上大返工。</div>
+        </div>
+        <div class="node-item use-accordion">
+          <div class="node-header">
+            <div class="node-index">3</div>
+            <div>
+              <h4>生成、校验与交付</h4>
+              <p class="dense-text">把 build、lint、validate、smoke 和 review 组成稳定的结果门禁。</p>
+            </div>
+          </div>
+          <div class="node-extra">关键控制点：结果既要看起来好，也要在结构、主题、安全性和一致性上站得住。</div>
+        </div>
+      </div>
+      <div class="glass-panel accent-gold">
+        <h3><i data-lucide="map"></i> 平台闭环图</h3>
+        <pre class="mermaid">
+flowchart TD
+  A[语义分解与任务规划] --> B[蓝图确认与结构校正]
+  B --> C[生成、校验与交付]
+        </pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === SLIDE 4: DENSITY / METRICS === -->
+<section class="slide" id="slide-4">
+  <div class="tech-bg"></div>
+  <div class="slide-content card">
+    <h2 class="slide-title reveal editable" style="font-size: var(--h2-size); margin-bottom: var(--content-gap);">
+      <i data-lucide="gauge"></i>
+      04. 平台价值与质量护栏 <span class="text-muted title-meta" style="font-size: 0.6em; vertical-align: middle;">[ 工程可信度 ]</span>
+    </h2>
+    <div class="grid-3 content-adaptive cards-fill">
+      <div class="glass-panel accent-blue">
+        <h3><i data-lucide="brain-circuit"></i> 语义正确性</h3>
+        <p class="dense-text">通过显式的结论层、明面层、深度层拆解，降低“主题还在、论证丢了”的生成风险。</p>
+        <div class="card-extra">重点保护：阶段语义、表格列含义、因果链、决策条件、关键数字。</div>
+      </div>
+      <div class="glass-panel accent-green">
+        <h3><i data-lucide="layout-grid"></i> 表达稳定性</h3>
+        <p class="dense-text">通过页面家族、布局约束、主题安全规则和图文一致性检查，保证连续页面有统一的阅读节奏。</p>
+        <div class="card-extra">重点保护：连续流程页一致性、主题切换可读性、Mermaid 角色清晰、视口内完整呈现。</div>
+      </div>
+      <div class="glass-panel accent-gold">
+        <h3><i data-lucide="badge-check"></i> 交付可验证</h3>
+        <p class="dense-text">在 build 之外加入 quick validate、result lint、regression smoke，使产物不仅好看，而且可解释、可回归。</p>
+        <div class="data-box">
+          <h4>示例指标</h4>
+          <p class="dense-text">结构返工下降 40% · 评审沟通轮次减少 30% · Deck 可直接展示率提升 2.1x</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

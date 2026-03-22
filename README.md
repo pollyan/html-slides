@@ -241,76 +241,40 @@ In other words: the system does not just try to generate something pretty — it
 
 ---
 
-## 📸 Demo Gallery Ideas
-
-A strong repo page should show visual proof, not just explain concepts.
-I recommend adding a dedicated gallery section with at least these screenshots:
-
-1. **Cover slide** — premium first impression
-2. **Process / timeline slide** — show page-family rhythm and flow clarity
-3. **Comparison slide** — show semantic chunking and contrast structure
-4. **Diagram-led slide** — show Mermaid integrated into the design language
-5. **High-density information slide** — prove the system can stay readable under real content pressure
-6. **Theme switch comparison** — the same slide under Dark / Light / High Contrast
-
-Recommended section title:
-
-```md
 ## 🖼️ Gallery
-```
 
-With image blocks like:
+The repository now includes a small showcase deck with synthetic but realistic business content, plus screenshots that highlight different strengths of the skill.
 
-```md
+**Open the demo deck:** [`docs/demo/showcase-demo.html`](./docs/demo/showcase-demo.html)
+
+### Cover
 ![Cover demo](./docs/screenshots/demo-cover.png)
-![Process demo](./docs/screenshots/demo-process.png)
+
+### Comparison
 ![Comparison demo](./docs/screenshots/demo-comparison.png)
-![Theme switch demo](./docs/screenshots/demo-theme-switch.png)
-```
 
-If possible, add one short GIF demonstrating:
+### Process + Diagram
+![Process demo](./docs/screenshots/demo-process.png)
 
-- slide navigation
-- theme switching
-- edit mode
-- hover expansion
+### Dense Information Slide
+![Dense demo](./docs/screenshots/demo-dense.png)
 
-That will communicate the runtime advantage immediately.
+### Theme Safety
+<div align="center">
+  <img src="./docs/screenshots/theme-dark.png" alt="Bonfire dark theme demo" width="32%" />
+  <img src="./docs/screenshots/theme-paper.png" alt="Paper indigo theme demo" width="32%" />
+  <img src="./docs/screenshots/theme-mist.png" alt="Mist teal theme demo" width="32%" />
+</div>
 
----
+### What the showcase is demonstrating
 
-## 🧪 Suggested Showcase Demo Decks
+- **Cover slide** — premium first impression, iconography, and title hierarchy
+- **Comparison slide** — semantic chunking and contrast-driven layout
+- **Process slide** — structured node timeline paired with a diagram that matches visible granularity
+- **Dense information slide** — higher information density without collapsing back into document-shaped prose
+- **Theme safety** — the same design system remains readable across multiple runtime themes
 
-If you want screenshots that really sell the project, create one or two dedicated showcase decks instead of relying only on random real outputs.
-
-### Demo Option A: AI Product Strategy Review
-Good for showing:
-
-- premium cover
-- roadmap pages
-- capability architecture
-- KPI / ROI blocks
-- risk and decision structure
-
-### Demo Option B: Agent-Driven Engineering Platform
-Good for showing:
-
-- process families
-- role collaboration
-- system topology
-- phased delivery
-- governance and validation pages
-
-### Demo Option C: Enterprise Knowledge Workflow Upgrade
-Good for showing:
-
-- before / after comparisons
-- layered process diagrams
-- role-responsibility matrices
-- implementation roadmap
-- measurable outcomes
-
-These demo decks do not need to be real customer material — they just need to be structurally rich and visually convincing.
+The showcase content is intentionally synthetic, so the repository can demonstrate layout quality and runtime behavior without depending on customer material.
 
 ---
 
@@ -375,6 +339,10 @@ html-slides/
 │   ├── run_regression_smoke.py
 │   └── evolution_review.py
 ├── samples/
+├── docs/
+│   ├── demo/            # Built showcase deck for GitHub preview
+│   ├── demo-source/     # Synthetic source fragment used to build the showcase
+│   └── screenshots/     # Gallery images used in the README
 ├── evals/
 └── agents/
 ```
