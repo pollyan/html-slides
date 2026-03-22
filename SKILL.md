@@ -1,12 +1,15 @@
 ---
 name: html-slides
 description: >-
-  Generate professional HTML slide presentations in the "Dark Night Bonfire"
-  style — identical to guanglianda-poc-slides-v2.html. Use when the user
-  provides a document, plan, or proposal text and wants to turn it into a
-  slide deck. The workflow is: read text → propose slide plan → user confirms
-  → review slide blueprints → user confirms → generate HTML. Edit mode and
-  fullscreen are always included.
+  Generate premium browser-native HTML slide decks from documents, plans,
+  proposals, PRDs, architecture notes, and research summaries. This skill is
+  built for semantic fidelity: it preserves arguments, exact numbers, named
+  entities, process stages, decision logic, and table meaning instead of
+  flattening source material into generic summaries. Use when a user wants a
+  polished presentation generated from source text with a fixed high-end design
+  system, mandatory slide-plan and blueprint checkpoints, adaptive layouts,
+  interactive depth, built-in edit/fullscreen support, theme-safe rendering,
+  and validation-backed delivery.
 metadata:
   pattern: generator+pipeline+reviewer
   interaction: multi-turn-checkpointed
